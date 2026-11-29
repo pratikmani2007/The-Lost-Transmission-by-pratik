@@ -1,0 +1,6 @@
+{
+  "name": "THE LAST TRANSMISSION",
+  "description": "An atmospheric abandoned radio station experience with genuine HTTP 200/404 routing, interactive shortwave frequencies, dynamic URL recognition, three-language support, hidden discoveries, and a playable escape mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
